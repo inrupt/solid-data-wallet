@@ -1,3 +1,31 @@
+# ⚠️ ARCHIVED REPOSITORY ⚠️
+- archive_date: 2026-04-02
+- archived_by: avazinrupt
+- last_commit: 896a34d
+- original_purpose: A white label React Native data wallet app for storing and sharing personal data, utilizing Solid Pods.
+- deprecation_reason: No longer in use
+- replacement_solution: none
+- security_scan_partition: archived-repos
+- review_schedule: semi-annual
+- next_review: [2026-09-01]
+## 🚨 SECURITY WARNING 🚨
+This repository is **ARCHIVED** and **NO LONGER MAINTAINED**. It may contain:
+- Known security vulnerabilities that will NOT be fixed
+- Outdated dependencies with critical security issues
+- Deprecated practices that do not meet current security standards
+**DO NOT USE THIS CODE (E.G. IN PRODUCTION)**
+### ⛔ This Repository:
+- Is NOT actively maintained
+- Will NOT receive security updates
+- Will NOT receive bug fixes
+- Should NOT be used as a reference for current practices
+### 📞 Questions?
+Contact: [security@inrupt.com](mailto:security@inrupt.com)
+[https://inrupt.com/security](https://inrupt.com/security)
+---
+This repository is retained for compliance/historical purposes only under the Inrupt Source Code Archive Standards.
+---
+# Original README
 # Solid Data Wallet
 
 This project produces a mobile React Native application for use with the Inrupt Data Wallet service.
